@@ -1,0 +1,9 @@
+{
+  "citationExportFormat": "csl-json",
+  "literatureNoteTitleTemplate": "@{{citekey}}",
+  "literatureNoteFolder": "02_literature",
+  "literatureNoteContentTemplate": "---\ntitle: {{title}}\ncitekey: {{citekey}}\ntype: literature\nauthors: {{authorString}}\nyear: {{year}}\nsource_link: {{zoteroSelectURI}}\ntags: [literature, to-distill]\nunit:\n---\n\n## 2–3 line takeaway\n-\n\n## CEM-P (Claim / Evidence / Method / Preconditions)\n- **Claim:**\n- **Evidence:**\n- **Method:**\n- **Preconditions / Limits:**\n\n## Where I’ll use this (task)\n-\n\n## Links\n- **Open in Zotero:** {{zoteroSelectURI}}\n",
+  "markdownCitationTemplate": "[@{{citekey}}]",
+  "alternativeMarkdownCitationTemplate": "@{{citekey}}",
+  "citationExportPath": "C:\\Users\\mwa042023\\OneDrive - Skellefteå kommun\\finance studies\\My Library.json"
+}
